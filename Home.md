@@ -4,6 +4,6 @@
 
 # Contributors
 
-1. [Noor Muhammad Tamim](https://github.com/tamim87)
+1.[Noor Muhammad Tamim](https://github.com/tamim87)
 
-2. [ Md. Mizanur Rahman Asif](https://github.com/mizanurasif)
+2.[Md. Mizanur Rahman Asif](https://github.com/mizanurasif)
