@@ -18,6 +18,6 @@
 <img src="https://github.com/tamim87/CardiacRecorder2.0/blob/main/images/ui_mockup_final/5.Edit%20and%20Delete%20option.jpg" width="34%" alt="error showing image" title="Edit and Delete">
 
 ## Update Record
-<img src="https://github.com/tamim87/CardiacRecorder2.0/blob/main/images/ui_mockup_final/6.update.jpg" width="34%" alt="error showing image" title="Update">
+<img src="https://github.com/tamim87/CardiacRecorder2.0/blob/main/images/ui_mockup_final/6.update.jpg" width="34%" alt="error showing image" title="Update Record">
 
 
