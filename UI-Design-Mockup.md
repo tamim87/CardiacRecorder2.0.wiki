@@ -1,5 +1,6 @@
 # Cardiac Recorder
-![error showing image](https://github.com/tamim87/CardiacRecorder2.0/blob/main/images/ui_mockup_final/ui_mockup_final.gif "UI Design Mockup")
+
+<img src="https://github.com/tamim87/CardiacRecorder2.0/blob/main/images/ui_mockup_final/ui_mockup_final.gif" width="30%" alt="error showing image" title="UI Design Mockup">
 
 ## Splash Screen
 ![1.](https://github.com/tamim87/CardiacRecorder2.0/blob/main/images/ui_mockup_final/1.Splash%20Screen.jpg "Splash Screen")<br>
